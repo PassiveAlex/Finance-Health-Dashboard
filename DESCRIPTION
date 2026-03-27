@@ -1,0 +1,24 @@
+Package: budgetBuddy
+Title: Personal Finance Tracker Prototype
+Version: 0.0.0.9000
+Authors@R:
+    person(given = "Mathew",
+           family = "Frame",
+           role = c("aut", "cre"),
+           email = "mathew@example.com")
+Description: A production-grade personal finance tracker built with golem
+    and bslib. Tracks income, expenses, savings goals, and budgeting
+    across customizable categories.
+License: MIT + file LICENSE
+Imports:
+    bslib,
+    config,
+    DT,
+    ggplot2,
+    golem,
+    scales,
+    shiny,
+    shinipsum
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.3
